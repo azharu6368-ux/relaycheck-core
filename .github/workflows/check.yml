@@ -1,0 +1,26 @@
+name: Schedule checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node --test test.js
+      - run: node cli.js safe.json --explain
+      - name: Verify the example fails on a real regression
+        run: |
+          status=0
+          node cli.js cases.json --fail-new --explain > result.json || status=$?
+          test "$status" -eq 1
+          node -e "require('node:assert/strict').equal(require('./result.json')[1].summary.regressions, 196)"
