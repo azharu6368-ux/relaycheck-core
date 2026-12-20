@@ -1,0 +1,146 @@
+[
+  {
+    "before": "2024b",
+    "after": "2026a",
+    "year": 2025,
+    "added": [
+      "America/Coyhaique"
+    ],
+    "removed": [],
+    "compared": 597,
+    "changed": 3,
+    "spans": [
+      {
+        "zone": "America/Asuncion",
+        "from": 29044980,
+        "until": 29327280,
+        "old": -240,
+        "now": -180
+      },
+      {
+        "zone": "Europe/Chisinau",
+        "from": 29054880,
+        "until": 29054940,
+        "old": 180,
+        "now": 120
+      },
+      {
+        "zone": "Europe/Chisinau",
+        "from": 29357280,
+        "until": 29357340,
+        "old": 120,
+        "now": 180
+      },
+      {
+        "zone": "Europe/Tiraspol",
+        "from": 29054880,
+        "until": 29054940,
+        "old": 180,
+        "now": 120
+      },
+      {
+        "zone": "Europe/Tiraspol",
+        "from": 29357280,
+        "until": 29357340,
+        "old": 120,
+        "now": 180
+      }
+    ]
+  },
+  {
+    "before": "2024b",
+    "after": "2026a",
+    "year": 2026,
+    "added": [
+      "America/Coyhaique"
+    ],
+    "removed": [],
+    "compared": 597,
+    "changed": 3,
+    "spans": [
+      {
+        "zone": "America/Asuncion",
+        "from": 29569140,
+        "until": 29851440,
+        "old": -240,
+        "now": -180
+      },
+      {
+        "zone": "Europe/Chisinau",
+        "from": 29579040,
+        "until": 29579100,
+        "old": 180,
+        "now": 120
+      },
+      {
+        "zone": "Europe/Chisinau",
+        "from": 29881440,
+        "until": 29881500,
+        "old": 120,
+        "now": 180
+      },
+      {
+        "zone": "Europe/Tiraspol",
+        "from": 29579040,
+        "until": 29579100,
+        "old": 180,
+        "now": 120
+      },
+      {
+        "zone": "Europe/Tiraspol",
+        "from": 29881440,
+        "until": 29881500,
+        "old": 120,
+        "now": 180
+      }
+    ]
+  },
+  {
+    "before": "2024b",
+    "after": "2026a",
+    "year": 2027,
+    "added": [
+      "America/Coyhaique"
+    ],
+    "removed": [],
+    "compared": 597,
+    "changed": 3,
+    "spans": [
+      {
+        "zone": "America/Asuncion",
+        "from": 30103380,
+        "until": 30375600,
+        "old": -240,
+        "now": -180
+      },
+      {
+        "zone": "Europe/Chisinau",
+        "from": 30103200,
+        "until": 30103260,
+        "old": 180,
+        "now": 120
+      },
+      {
+        "zone": "Europe/Chisinau",
+        "from": 30415680,
+        "until": 30415740,
+        "old": 120,
+        "now": 180
+      },
+      {
+        "zone": "Europe/Tiraspol",
+        "from": 30103200,
+        "until": 30103260,
+        "old": 180,
+        "now": 120
+      },
+      {
+        "zone": "Europe/Tiraspol",
+        "from": 30415680,
+        "until": 30415740,
+        "old": 120,
+        "now": 180
+      }
+    ]
+  }
+]

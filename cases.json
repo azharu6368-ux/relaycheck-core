@@ -1,0 +1,6 @@
+[
+{"year":2026,"before":"2025b","after":"2026a","source":"Asia/Dubai","target":"Europe/London","start":"12:00","read":"09:15","runtime":45,"buffer":10,"limit":60,"weekdays":false},
+{"year":2025,"before":"2024b","after":"2025b","source":"Etc/UTC","target":"America/Asuncion","start":"11:00","read":"08:25","runtime":45,"buffer":10,"limit":60,"weekdays":false},
+{"year":2026,"before":"2025b","after":"2026a","source":"America/New_York","target":"Asia/Kolkata","start":"02:30","read":"14:00","runtime":30,"buffer":10,"limit":60,"weekdays":false},
+{"year":2026,"before":"2025b","after":"2026a","source":"Europe/London","target":"Asia/Dubai","start":"01:30","read":"07:00","runtime":30,"buffer":10,"limit":60,"weekdays":false}
+]

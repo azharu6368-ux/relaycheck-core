@@ -1,0 +1,13 @@
+{
+  "name": "relaycheck-core",
+  "version": "1.0.0",
+  "description": "Compare time-zone database releases for scheduled job dependencies",
+  "license": "MIT",
+  "author": "Umer Azhar",
+  "private": true,
+  "main": "engine.js",
+  "bin": {"relaycheck": "cli.js"},
+  "repository": "github:azharu6368-ux/relaycheck-core",
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test test.js", "audit:schedule": "node cli.js safe.json"}
+}
